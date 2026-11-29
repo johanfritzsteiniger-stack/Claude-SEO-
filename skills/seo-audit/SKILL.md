@@ -150,7 +150,7 @@ Write `{domain}-audit/audit-data.json` with this shape so `"${CLAUDE_PLUGIN_ROOT
 - Third-party script impact
 
 ### Images
-- Missing alt text
+- Missing alt text: report content-image alt gaps (`images-missing-alt` / `images_summary.content`), interactive control images missing alt (`control-images-missing-alt` / `images_summary.control`, accessibility finding), and unmarked decorative/UI images missing `alt=""` (`decorative-images-missing-alt`, Low severity; tracking pixels excluded) as separate findings so decorative icons and tracking pixels do not distort the content-image alt ratio
 - Oversized images
 - Format recommendations
 
